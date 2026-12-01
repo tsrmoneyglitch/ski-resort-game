@@ -11,7 +11,7 @@
   var W = window.__peakPrewarm = { state: 'off', done: 0, total: 0, ms: 0 };
   window.peakPrewarmGo = function () { };
   if (!window.WebGL2RenderingContext || !window.fetch) return;
-  var ID = '0cb6dec802dd', KEY = 'peak_prewarm_';   // web.py writes the pack's id here
+  var ID = '28bb7b091fef', KEY = 'peak_prewarm_';   // web.py writes the pack's id here
   // The pack's captures: Medium (desktop default) and Low (touch) resorts, and Boot: the few the engine needs
   // before "Who's playing?" (two sky shaders, ~1 s each), started as soon as the pack arrives.
   var BIT = { Medium: 1, Low: 2, Boot: 4 };
